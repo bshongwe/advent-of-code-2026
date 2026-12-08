@@ -1,6 +1,6 @@
 # 🎄 Advent of Code 2026
 
-Welcome to my Advent of Code 2025 solutions repository! This repo contains automated tooling and solutions for all 12 days of coding challenges.
+Welcome to my Advent of Code 2026 solutions repository! This repo contains automated tooling and solutions for all 12 days of coding challenges.
 
 ## 📁 Repository Structure
 
@@ -85,7 +85,7 @@ node solution-part2.js       # Part 2
 
 ## 📚 Resources
 
-- [Advent of Code 2025](https://adventofcode.com/2026)
+- [Advent of Code 2026](https://adventofcode.com/2026)
 - [AoC Reddit Community](https://www.reddit.com/r/adventofcode/)
 - [Python Documentation](https://docs.python.org/3/)
 - [Rust Documentation](https://doc.rust-lang.org/)
