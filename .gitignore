@@ -1,0 +1,7 @@
+# AOC 2026
+*/input.txt
+*/*.csv
+CRON_SETUP.md
+*.log
+*.DS_Store
+.vscode/
