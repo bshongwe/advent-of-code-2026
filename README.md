@@ -90,6 +90,16 @@ node solution-part2.js       # Part 2
 
 ## Daily Log
 
+### Day 3 (Dec 3, 2026)
+- **Challenge**: Foggy Forest
+- **Part 1**: The train comes to a stop in a large, misty forest. The Elves are here for petrichor, and they ne...
+- **Part 2**: [Enhanced version - update after completing]
+- **Languages**: Python, Rust
+- **Time to Solve**: [Your time here]
+- **Difficulty**: ⭐⭐⭐☆☆
+
+
+
 ### Day 2 (Dec 2, 2026)
 - **Challenge**: Fulminating Farmland
 - **Part 1**: You ride the train to its first stop: a large farm surrounded by fields. The Elves explain that y...
