@@ -133,24 +133,31 @@ def update_daily_log(day, title, description, difficulty="⭐⭐⭐☆☆"):
 
 """
     
-    # Find where to insert the new entry (before Goals section)
-    goals_marker = "## Goals"
-    
-    if goals_marker in content:
-        content = content.replace(goals_marker, f"{new_entry}{goals_marker}")
-        
-        # Update timestamp
-        current_date = datetime.now().strftime("%B %d, %Y")
-        timestamp_pattern = r"\*Last updated: [^*]+\*"
-        new_timestamp = f"*Last updated: {current_date}*"
-        content = re.sub(timestamp_pattern, new_timestamp, content)
-        
-        readme_path.write_text(content, encoding="utf-8")
-        print(f"Added Day {day} daily log entry: {title}")
-        return True
+    daily_log_marker = "## Daily Log"
+    if daily_log_marker in content:
+        content = content.replace(
+            daily_log_marker, f"{daily_log_marker}\n\n{new_entry}", 1
+        )
     else:
-        print("Could not find insertion point in README.md")
-        return False
+        resources_marker = "## 📚 Resources"
+        if resources_marker in content:
+            content = content.replace(
+                resources_marker,
+                f"{daily_log_marker}\n\n{new_entry}{resources_marker}",
+                1,
+            )
+        else:
+            content = content.rstrip() + f"\n\n{daily_log_marker}\n\n{new_entry}"
+
+    # Update timestamp
+    current_date = datetime.now().strftime("%B %d, %Y")
+    timestamp_pattern = r"\*Last updated: [^*]+\*"
+    new_timestamp = f"*Last updated: {current_date}*"
+    content = re.sub(timestamp_pattern, new_timestamp, content)
+
+    readme_path.write_text(content, encoding="utf-8")
+    print(f"Added Day {day} daily log entry: {title}")
+    return True
 
 def update_daily_log_languages(day, part):
     """Update Languages line and Part 2 in Daily Log"""

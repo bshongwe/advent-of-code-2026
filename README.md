@@ -22,6 +22,11 @@ advent-of-code-2025/
 
 ## 🚀 Quick Start
 
+### Install Python Dependencies
+```bash
+python3 -m pip install -r requirements.txt
+```
+
 ### Generate Today's Files
 ```bash
 python3 generate_day.py
@@ -82,6 +87,26 @@ cd day-X
 node solution.js             # Part 1
 node solution-part2.js       # Part 2
 ```
+
+## Daily Log
+
+### Day 2 (Dec 2, 2026)
+- **Challenge**: Fulminating Farmland
+- **Part 1**: You ride the train to its first stop: a large farm surrounded by fields. The Elves explain that y...
+- **Part 2**: [Enhanced version - update after completing]
+- **Languages**: Python, Rust
+- **Time to Solve**: [Your time here]
+- **Difficulty**: ⭐⭐⭐☆☆
+
+
+
+### Day 1 (Dec 1, 2026)
+- **Challenge**: Dusty Shed
+- **Part 1**: "So, you know how we've been having such bad weather?" The Elf's hat is almost blown off her head...
+- **Part 2**: [Enhanced version - update after completing]
+- **Languages**: Python, Rust
+- **Time to Solve**: [Your time here]
+- **Difficulty**: ⭐⭐⭐☆☆
 
 ## 📚 Resources
 
